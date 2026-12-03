@@ -7,6 +7,8 @@ import java.util.concurrent.atomic.AtomicLong;
 import com.duatimber.io.ManifestFiles;
 import com.duatimber.domain.Consignment;
 import com.duatimber.domain.WeightRules;
+import com.duatimber.io.ManifestException;
+import com.duatimber.io.ManifestParser;
 
 // Dua Timber Exporters: daily manifest tally.
 // Reads the port's manifest files, one per vessel, totals the weight loaded on each
@@ -42,9 +44,10 @@ public class BatchTally {
             int lineNo = 0;
             while ((line = r.readLine()) != null) {
                 lineNo++;
-                String problem = processLine(line);
-                if (problem != null) {
-                    rejectedLines.add(f.getFileName() + " line " + lineNo + ": " + problem + " [" + line + "]");
+                try {
+                    record(ManifestParser.parse(line));
+                } catch (ManifestException e) {
+                    rejectedLines.add(f.getFileName() + " line " + lineNo + ": " + e.getMessage() + " [" + line + "]");
                 }
             }
         } catch (IOException e) {
@@ -52,29 +55,13 @@ public class BatchTally {
         }
     }
 
-    // Handles one line. Returns null if it was counted, or the reason it was rejected.
-    String processLine(String line) {
-        String[] p = line.split(",");
-        if (p.length < 4) return "expected 4 fields but found " + p.length;
-        String type = p[2];
-        long value;
-        try {
-            value = Long.parseLong(p[3]);
-        } catch (NumberFormatException e) {
-            return "weight is not a whole number";
-        }
-        Consignment c = switch (type) {
-            case "DOMESTIC" -> new Consignment.Domestic(p[0], p[1], value);
-            case "EXPORT" -> new Consignment.Export(p[0], p[1], value);
-            default -> null;
-        };
-        if (c == null) return "unknown consignment type " + type;
+    // Adds one consignment to the shared tallies.
+    void record(Consignment c) {
         totals.merge(c.vessel(), c.kg(), Long::sum);
         if (WeightRules.isOverweight(c)) {
             overweightContainers.incrementAndGet();
             addWarning(WeightRules.overweightMessage(c));
         }
-        return null;
     }
 
     void addWarning(String msg) {
