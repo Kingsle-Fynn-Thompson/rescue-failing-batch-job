@@ -6,6 +6,7 @@ import java.io.*;
 import java.nio.file.*;
 import java.util.*;
 import java.util.concurrent.atomic.AtomicInteger;
+import com.duatimber.report.ReportPrinter;
 
 // Dua Timber Exporters: daily manifest tally.
 // Reads the port's manifest files, one per vessel, totals the weight loaded on each
@@ -13,7 +14,6 @@ import java.util.concurrent.atomic.AtomicInteger;
 // Domestic and export consignments have different limits.
 // Run "stress" to check the tally stays correct when the workers are busy.
 public class BatchTally {
-
     static final int FILES = 150;
     static final int RECORDS_PER_FILE = 60;
 
@@ -28,14 +28,7 @@ public class BatchTally {
     }
 
     static void runOnce() throws Exception {
-        TallyResult result = new ManifestTally().run(8);
-        System.out.println(result.vesselCount() + " vessels loaded, " + result.grandTotalKg() + " kg in total.");
-        System.out.println(result.overweightContainers() + " containers over their legal limit, for example:");
-        result.warnings().stream().limit(5).forEach(w -> System.out.println("  " + w));
-        if (!result.rejectedLines().isEmpty()) {
-            System.out.println(result.rejectedLines().size() + " lines could not be read and were NOT counted, for example:");
-            result.rejectedLines().stream().limit(5).forEach(l -> System.out.println("  " + l));
-        }
+        ReportPrinter.print(new ManifestTally().run(8), System.out);
     }
 
     // ---------------------------------------------------------------- generate
