@@ -1,30 +1,21 @@
+import com.duatimber.io.ManifestFiles;
+import com.duatimber.tally.ManifestTally;
+import com.duatimber.tally.TallyResult;
+
 import java.io.*;
 import java.nio.file.*;
 import java.util.*;
-import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicInteger;
-import java.util.concurrent.atomic.AtomicLong;
-import com.duatimber.io.ManifestFiles;
-import com.duatimber.domain.Consignment;
-import com.duatimber.domain.WeightRules;
-import com.duatimber.io.ManifestException;
-import com.duatimber.io.ManifestParser;
 
 // Dua Timber Exporters: daily manifest tally.
 // Reads the port's manifest files, one per vessel, totals the weight loaded on each
 // vessel, and flags every container over its legal limit before the ship sails.
-// Domestic and export consignments have different limits. It works in a quiet week.
-// Run "stress" to see the trouble the clerks keep hitting.
+// Domestic and export consignments have different limits.
+// Run "stress" to check the tally stays correct when the workers are busy.
 public class BatchTally {
 
     static final int FILES = 150;
     static final int RECORDS_PER_FILE = 60;
-
-    // Shared tallies. Each one is a thread-safe type, so many workers can update them at once.
-    final Map<String, Long> totals = new ConcurrentHashMap<>();   // kilograms loaded per vessel
-    final AtomicLong overweightContainers = new AtomicLong();     // containers over their legal limit
-    final Set<String> warnings = ConcurrentHashMap.newKeySet();   // one flag per overweight container
-    final Queue<String> rejectedLines = new ConcurrentLinkedQueue<>();   // lines that could not be counted
 
     public static void main(String[] args) throws Exception {
         String cmd = args.length > 0 ? args[0] : "run";
@@ -32,61 +23,18 @@ public class BatchTally {
             case "generate" -> generate();
             case "stress" -> stress(args.length > 1 ? Integer.parseInt(args[1]) : 200,
                     args.length > 2 ? Integer.parseInt(args[2]) : 16);
-            default -> new BatchTally().runOnce();
+            default -> runOnce();
         }
     }
 
-    // Read one log file and add its records to the shared tallies.
-    // A line that cannot be counted is recorded, never silently dropped.
-    void processFile(Path f) {
-        try (BufferedReader r = ManifestFiles.openLog(f)) {
-            String line;
-            int lineNo = 0;
-            while ((line = r.readLine()) != null) {
-                lineNo++;
-                try {
-                    record(ManifestParser.parse(line));
-                } catch (ManifestException e) {
-                    rejectedLines.add(f.getFileName() + " line " + lineNo + ": " + e.getMessage() + " [" + line + "]");
-                }
-            }
-        } catch (IOException e) {
-            System.out.println("could not read " + f + ": " + e.getMessage());
-        }
-    }
-
-    // Adds one consignment to the shared tallies.
-    void record(Consignment c) {
-        totals.merge(c.vessel(), c.kg(), Long::sum);
-        if (WeightRules.isOverweight(c)) {
-            overweightContainers.incrementAndGet();
-            addWarning(WeightRules.overweightMessage(c));
-        }
-    }
-
-    void addWarning(String msg) {
-        warnings.add(msg);      // a set ignores a message it already holds, in one atomic step
-    }
-
-    long tally(int threads) throws Exception {
-        totals.clear(); overweightContainers.set(0); warnings.clear(); rejectedLines.clear();
-        ExecutorService pool = Executors.newFixedThreadPool(threads);
-        for (Path f : ManifestFiles.listData()) pool.execute(() -> processFile(f));
-        pool.shutdown();
-        pool.awaitTermination(1, TimeUnit.MINUTES);
-        long grand = 0;
-        for (long v : totals.values()) grand += v;
-        return grand;
-    }
-
-    void runOnce() throws Exception {
-        long grand = tally(8);
-        System.out.println(totals.size() + " vessels loaded, " + grand + " kg in total.");
-        System.out.println(overweightContainers.get() + " containers over their legal limit, for example:");
-        warnings.stream().limit(5).forEach(w -> System.out.println("  " + w));
-        if (!rejectedLines.isEmpty()) {
-            System.out.println(rejectedLines.size() + " lines could not be read and were NOT counted, for example:");
-            rejectedLines.stream().limit(5).forEach(l -> System.out.println("  " + l));
+    static void runOnce() throws Exception {
+        TallyResult result = new ManifestTally().run(8);
+        System.out.println(result.vesselCount() + " vessels loaded, " + result.grandTotalKg() + " kg in total.");
+        System.out.println(result.overweightContainers() + " containers over their legal limit, for example:");
+        result.warnings().stream().limit(5).forEach(w -> System.out.println("  " + w));
+        if (!result.rejectedLines().isEmpty()) {
+            System.out.println(result.rejectedLines().size() + " lines could not be read and were NOT counted, for example:");
+            result.rejectedLines().stream().limit(5).forEach(l -> System.out.println("  " + l));
         }
     }
 
@@ -135,15 +83,15 @@ public class BatchTally {
         int wrong = 0, crashedRuns = 0, shown = 0;
         for (int i = 0; i < runs; i++) {
             int before = crashedWorkers.get();
-            BatchTally job = new BatchTally();
-            long grand = job.tally(threads);
+            TallyResult result = new ManifestTally().run(threads);
+            long grand = result.grandTotalKg();
             boolean crashed = crashedWorkers.get() > before;
-            boolean bad = grand != expGrand || job.overweightContainers.get() != expScalar || job.warnings.size() != expWarnings;
+            boolean bad = grand != expGrand || result.overweightContainers() != expScalar || result.warnings().size() != expWarnings;
             if (crashed) crashedRuns++;
             if (bad) wrong++;
             if ((crashed || bad) && shown++ < 10) {
                 System.out.println("run " + i + ": grand " + grand + " (expected " + expGrand + "), overweight containers "
-                        + job.overweightContainers.get() + " (expected " + expScalar + "), overweight flags " + job.warnings.size()
+                        + result.overweightContainers() + " (expected " + expScalar + "), overweight flags " + result.warnings().size()
                         + " (expected " + expWarnings + ")" + (crashed ? ", a worker thread crashed" : ""));
             }
         }
