@@ -4,6 +4,7 @@ import java.util.*;
 import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
+import com.duatimber.io.ManifestFiles;
 
 // Dua Timber Exporters: daily manifest tally.
 // Reads the port's manifest files, one per vessel, totals the weight loaded on each
@@ -14,30 +15,25 @@ public class BatchTally {
 
     static final int FILES = 150;
     static final int RECORDS_PER_FILE = 60;
-    static final Path DATA = Paths.get("data");
 
-    // Shared tallies. These are final, so they are safe to share... right?
+    // Shared tallies. Each one is a thread-safe type, so many workers can update them at once.
     final Map<String, Long> totals = new ConcurrentHashMap<>();   // kilograms loaded per vessel
-    final AtomicLong overweightContainers = new AtomicLong();                                   // containers over their legal limit
-    final Set<String> warnings = ConcurrentHashMap.newKeySet();     // one flag per overweight container
-
-    // Counts every log reader opened and closed. The stress mode reports them.
-    static final AtomicInteger READERS_OPENED = new AtomicInteger();
-    static final AtomicInteger READERS_CLOSED = new AtomicInteger();
+    final AtomicLong overweightContainers = new AtomicLong();     // containers over their legal limit
+    final Set<String> warnings = ConcurrentHashMap.newKeySet();   // one flag per overweight container
 
     public static void main(String[] args) throws Exception {
         String cmd = args.length > 0 ? args[0] : "run";
         switch (cmd) {
             case "generate" -> generate();
             case "stress" -> stress(args.length > 1 ? Integer.parseInt(args[1]) : 200,
-                                    args.length > 2 ? Integer.parseInt(args[2]) : 16);
+                    args.length > 2 ? Integer.parseInt(args[2]) : 16);
             default -> new BatchTally().runOnce();
         }
     }
 
     // Read one log file and add its records to the shared tallies.
     void processFile(Path f) {
-        try (BufferedReader r = openLog(f)){
+        try (BufferedReader r = ManifestFiles.openLog(f)) {
             String line;
             while ((line = r.readLine()) != null) {
                 String[] p = line.split(",");
@@ -71,7 +67,7 @@ public class BatchTally {
     long tally(int threads) throws Exception {
         totals.clear(); overweightContainers.set(0); warnings.clear();
         ExecutorService pool = Executors.newFixedThreadPool(threads);
-        for (Path f : listData()) pool.execute(() -> processFile(f));
+        for (Path f : ManifestFiles.listData()) pool.execute(() -> processFile(f));
         pool.shutdown();
         pool.awaitTermination(1, TimeUnit.MINUTES);
         long grand = 0;
@@ -86,29 +82,10 @@ public class BatchTally {
         warnings.stream().limit(5).forEach(w -> System.out.println("  " + w));
     }
 
-    static BufferedReader openLog(Path f) throws IOException {
-        READERS_OPENED.incrementAndGet();
-        return new BufferedReader(new FileReader(f.toFile())) {
-            @Override public void close() throws IOException {
-                READERS_CLOSED.incrementAndGet();
-                super.close();
-            }
-        };
-    }
-
-    static List<Path> listData() throws IOException {
-        List<Path> out = new ArrayList<>();
-        try (DirectoryStream<Path> ds = Files.newDirectoryStream(DATA, "*.log")) {
-            for (Path p : ds) out.add(p);
-        }
-        out.sort(Comparator.naturalOrder());
-        return out;
-    }
-
     // ---------------------------------------------------------------- generate
     static void generate() throws IOException {
-        Files.createDirectories(DATA);
-        try (DirectoryStream<Path> ds = Files.newDirectoryStream(DATA, "*.log")) {
+        Files.createDirectories(ManifestFiles.DATA);
+        try (DirectoryStream<Path> ds = Files.newDirectoryStream(ManifestFiles.DATA, "*.log")) {
             for (Path p : ds) Files.delete(p);
         }
         Random rnd = new Random(42);
@@ -130,9 +107,9 @@ public class BatchTally {
                             + (export ? "export limit 26000" : "domestic limit 28000") + ")");
                 }
             }
-            Files.writeString(DATA.resolve(vessel + "_manifest.log"), sb.toString());
+            Files.writeString(ManifestFiles.DATA.resolve(vessel + "_manifest.log"), sb.toString());
         }
-        Files.writeString(DATA.resolve("EXPECTED.txt"),
+        Files.writeString(ManifestFiles.DATA.resolve("EXPECTED.txt"),
                 expectedGrand + "," + expectedScalar + "," + expectedWarnings.size() + "\n");
         System.out.println("Generated " + FILES + " files. Expected: grand total " + expectedGrand
                 + ", overweight containers " + expectedScalar + ", " + expectedWarnings.size() + " overweight flags.");
@@ -140,13 +117,13 @@ public class BatchTally {
 
     // ---------------------------------------------------------------- stress
     static void stress(int runs, int threads) throws Exception {
-        String[] e = Files.readString(DATA.resolve("EXPECTED.txt")).trim().split(",");
+        String[] e = Files.readString(ManifestFiles.DATA.resolve("EXPECTED.txt")).trim().split(",");
         long expGrand = Long.parseLong(e[0]), expScalar = Long.parseLong(e[1]);
         int expWarnings = Integer.parseInt(e[2]);
         AtomicInteger crashedWorkers = new AtomicInteger();
         Thread.setDefaultUncaughtExceptionHandler((t, ex) -> crashedWorkers.incrementAndGet());
-        READERS_OPENED.set(0);
-        READERS_CLOSED.set(0);
+        ManifestFiles.READERS_OPENED.set(0);
+        ManifestFiles.READERS_CLOSED.set(0);
         int wrong = 0, crashedRuns = 0, shown = 0;
         for (int i = 0; i < runs; i++) {
             int before = crashedWorkers.get();
@@ -164,6 +141,7 @@ public class BatchTally {
         }
         System.out.println("--- " + runs + " runs on " + threads + " threads: " + wrong + " wrong, "
                 + crashedRuns + " with a crashed worker, " + (runs - wrong) + " correct");
-        System.out.println("--- log readers opened: " + READERS_OPENED.get() + ", closed: " + READERS_CLOSED.get());
+        System.out.println("--- log readers opened: " + ManifestFiles.READERS_OPENED.get()
+                + ", closed: " + ManifestFiles.READERS_CLOSED.get());
     }
 }
