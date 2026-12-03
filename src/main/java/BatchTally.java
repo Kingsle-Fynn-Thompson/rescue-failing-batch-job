@@ -17,7 +17,7 @@ public class BatchTally {
     static final Path DATA = Paths.get("data");
 
     // Shared tallies. These are final, so they are safe to share... right?
-    final Map<String, Long> totals = new HashMap<>();   // kilograms loaded per vessel
+    final Map<String, Long> totals = new ConcurrentHashMap<>();   // kilograms loaded per vessel
     final AtomicLong overweightContainers = new AtomicLong();                                   // containers over their legal limit
     final List<String> warnings = new ArrayList<>();     // one flag per overweight container
 
@@ -46,13 +46,13 @@ public class BatchTally {
                 String type = p[2];
                 long value = Long.parseLong(p[3]);
                 if (type.equals("DOMESTIC")) {
-                    totals.put(key, totals.getOrDefault(key, 0L) + value);
+                    totals.merge(key, value, Long::sum);
                     if (value > 28000) {
                         overweightContainers.incrementAndGet();
                         addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (domestic limit 28000)");
                     }
                 } else if (type.equals("EXPORT")) {
-                    totals.put(key, totals.getOrDefault(key, 0L) + value);
+                    totals.merge(key, value, Long::sum);
                     if (value > 26000) {
                         overweightContainers.incrementAndGet();
                         addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (export limit 26000)");
