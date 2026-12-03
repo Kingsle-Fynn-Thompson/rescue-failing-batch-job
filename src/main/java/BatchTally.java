@@ -5,6 +5,8 @@ import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
 import com.duatimber.io.ManifestFiles;
+import com.duatimber.domain.Consignment;
+import com.duatimber.domain.WeightRules;
 
 // Dua Timber Exporters: daily manifest tally.
 // Reads the port's manifest files, one per vessel, totals the weight loaded on each
@@ -54,8 +56,6 @@ public class BatchTally {
     String processLine(String line) {
         String[] p = line.split(",");
         if (p.length < 4) return "expected 4 fields but found " + p.length;
-        String key = p[0];
-        String id = p[1];
         String type = p[2];
         long value;
         try {
@@ -63,20 +63,16 @@ public class BatchTally {
         } catch (NumberFormatException e) {
             return "weight is not a whole number";
         }
-        if (type.equals("DOMESTIC")) {
-            totals.merge(key, value, Long::sum);
-            if (value > 28000) {
-                overweightContainers.incrementAndGet();
-                addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (domestic limit 28000)");
-            }
-        } else if (type.equals("EXPORT")) {
-            totals.merge(key, value, Long::sum);
-            if (value > 26000) {
-                overweightContainers.incrementAndGet();
-                addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (export limit 26000)");
-            }
-        } else {
-            return "unknown consignment type " + type;
+        Consignment c = switch (type) {
+            case "DOMESTIC" -> new Consignment.Domestic(p[0], p[1], value);
+            case "EXPORT" -> new Consignment.Export(p[0], p[1], value);
+            default -> null;
+        };
+        if (c == null) return "unknown consignment type " + type;
+        totals.merge(c.vessel(), c.kg(), Long::sum);
+        if (WeightRules.isOverweight(c)) {
+            overweightContainers.incrementAndGet();
+            addWarning(WeightRules.overweightMessage(c));
         }
         return null;
     }
