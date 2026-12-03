@@ -20,6 +20,7 @@ public class BatchTally {
     final Map<String, Long> totals = new ConcurrentHashMap<>();   // kilograms loaded per vessel
     final AtomicLong overweightContainers = new AtomicLong();     // containers over their legal limit
     final Set<String> warnings = ConcurrentHashMap.newKeySet();   // one flag per overweight container
+    final Queue<String> rejectedLines = new ConcurrentLinkedQueue<>();   // lines that could not be counted
 
     public static void main(String[] args) throws Exception {
         String cmd = args.length > 0 ? args[0] : "run";
@@ -32,27 +33,16 @@ public class BatchTally {
     }
 
     // Read one log file and add its records to the shared tallies.
+    // A line that cannot be counted is recorded, never silently dropped.
     void processFile(Path f) {
         try (BufferedReader r = ManifestFiles.openLog(f)) {
             String line;
+            int lineNo = 0;
             while ((line = r.readLine()) != null) {
-                String[] p = line.split(",");
-                String key = p[0];
-                String id = p[1];
-                String type = p[2];
-                long value = Long.parseLong(p[3]);
-                if (type.equals("DOMESTIC")) {
-                    totals.merge(key, value, Long::sum);
-                    if (value > 28000) {
-                        overweightContainers.incrementAndGet();
-                        addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (domestic limit 28000)");
-                    }
-                } else if (type.equals("EXPORT")) {
-                    totals.merge(key, value, Long::sum);
-                    if (value > 26000) {
-                        overweightContainers.incrementAndGet();
-                        addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (export limit 26000)");
-                    }
+                lineNo++;
+                String problem = processLine(line);
+                if (problem != null) {
+                    rejectedLines.add(f.getFileName() + " line " + lineNo + ": " + problem + " [" + line + "]");
                 }
             }
         } catch (IOException e) {
@@ -60,12 +50,43 @@ public class BatchTally {
         }
     }
 
+    // Handles one line. Returns null if it was counted, or the reason it was rejected.
+    String processLine(String line) {
+        String[] p = line.split(",");
+        if (p.length < 4) return "expected 4 fields but found " + p.length;
+        String key = p[0];
+        String id = p[1];
+        String type = p[2];
+        long value;
+        try {
+            value = Long.parseLong(p[3]);
+        } catch (NumberFormatException e) {
+            return "weight is not a whole number";
+        }
+        if (type.equals("DOMESTIC")) {
+            totals.merge(key, value, Long::sum);
+            if (value > 28000) {
+                overweightContainers.incrementAndGet();
+                addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (domestic limit 28000)");
+            }
+        } else if (type.equals("EXPORT")) {
+            totals.merge(key, value, Long::sum);
+            if (value > 26000) {
+                overweightContainers.incrementAndGet();
+                addWarning("Overweight: " + id + " on " + key + ", " + value + " kg (export limit 26000)");
+            }
+        } else {
+            return "unknown consignment type " + type;
+        }
+        return null;
+    }
+
     void addWarning(String msg) {
-        warnings.add(msg);
+        warnings.add(msg);      // a set ignores a message it already holds, in one atomic step
     }
 
     long tally(int threads) throws Exception {
-        totals.clear(); overweightContainers.set(0); warnings.clear();
+        totals.clear(); overweightContainers.set(0); warnings.clear(); rejectedLines.clear();
         ExecutorService pool = Executors.newFixedThreadPool(threads);
         for (Path f : ManifestFiles.listData()) pool.execute(() -> processFile(f));
         pool.shutdown();
@@ -80,6 +101,10 @@ public class BatchTally {
         System.out.println(totals.size() + " vessels loaded, " + grand + " kg in total.");
         System.out.println(overweightContainers.get() + " containers over their legal limit, for example:");
         warnings.stream().limit(5).forEach(w -> System.out.println("  " + w));
+        if (!rejectedLines.isEmpty()) {
+            System.out.println(rejectedLines.size() + " lines could not be read and were NOT counted, for example:");
+            rejectedLines.stream().limit(5).forEach(l -> System.out.println("  " + l));
+        }
     }
 
     // ---------------------------------------------------------------- generate
