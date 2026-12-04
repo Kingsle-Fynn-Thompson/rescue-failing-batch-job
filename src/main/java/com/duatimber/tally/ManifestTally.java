@@ -34,7 +34,10 @@ public class ManifestTally {
         ExecutorService pool = Executors.newFixedThreadPool(threads);
         for (Path f : ManifestFiles.listData()) pool.execute(() -> processFile(f));
         pool.shutdown();
-        pool.awaitTermination(1, TimeUnit.MINUTES);
+        if (!pool.awaitTermination(1, TimeUnit.MINUTES)) {
+            pool.shutdownNow();
+            throw new IllegalStateException("Tally did not finish in time, so the totals would be incomplete");
+        }
         long grand = 0;
         for (long v : totals.values()) grand += v;
         return new TallyResult(grand, totals.size(), overweightContainers.get(),
