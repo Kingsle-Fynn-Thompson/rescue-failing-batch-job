@@ -1,6 +1,6 @@
 # DIAGNOSIS: observations before any code change
 
-The raw output for everything below will be committed in `evidence/before/` in the next commit. The code in this repository is still the original.
+Sections 1 to 5 were written and committed before I changed any code (commit `1f98667`). The raw output for them is saved in `evidence/before/`. Section 6 was added at the end, after the fixes.
 
 ## 1. What I ran
 | Command | Result |
