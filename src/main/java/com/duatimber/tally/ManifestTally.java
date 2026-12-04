@@ -59,7 +59,9 @@ public class ManifestTally {
                 }
             }
         } catch (IOException e) {
-            System.out.println("could not read " + f + ": " + e.getMessage());
+            rejectedLines.add(f.getFileName() + ": file could not be read: " + e.getMessage());
+        } catch (RuntimeException e) {
+            rejectedLines.add(f.getFileName() + ": stopped early by an unexpected error: " + e);
         }
     }
 
