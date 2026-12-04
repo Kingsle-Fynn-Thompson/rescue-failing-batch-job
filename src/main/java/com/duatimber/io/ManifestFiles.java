@@ -21,7 +21,7 @@ public class ManifestFiles {
     public static final AtomicInteger READERS_OPENED = new AtomicInteger();
     public static final AtomicInteger READERS_CLOSED = new AtomicInteger();
 
-    public static BufferedReader openLog(Path f) throws IOException {
+    public static BufferedReader openManifest(Path f) throws IOException {
         READERS_OPENED.incrementAndGet();
         return new BufferedReader(new FileReader(f.toFile())) {
             @Override public void close() throws IOException {

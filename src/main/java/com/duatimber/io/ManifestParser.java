@@ -9,20 +9,20 @@ public final class ManifestParser {
     private ManifestParser() {}
 
     public static Consignment parse(String line) throws ManifestException {
-        String[] p = line.split(",");
-        if (p.length < 4) {
-            throw new ManifestException("expected 4 fields but found " + p.length);
+        String[] fields = line.split(",");
+        if (fields.length < 4) {
+            throw new ManifestException("expected 4 fields but found " + fields.length);
         }
         long kg;
         try {
-            kg = Long.parseLong(p[3]);
+            kg = Long.parseLong(fields[3]);
         } catch (NumberFormatException e) {
             throw new ManifestException("weight is not a whole number");
         }
-        return switch (p[2]) {
-            case "DOMESTIC" -> new Consignment.Domestic(p[0], p[1], kg);
-            case "EXPORT" -> new Consignment.Export(p[0], p[1], kg);
-            default -> throw new ManifestException("unknown consignment type " + p[2]);
+        return switch (fields[2]) {
+            case "DOMESTIC" -> new Consignment.Domestic(fields[0], fields[1], kg);
+            case "EXPORT" -> new Consignment.Export(fields[0], fields[1], kg);
+            default -> throw new ManifestException("unknown consignment type " + fields[2]);
         };
     }
 }

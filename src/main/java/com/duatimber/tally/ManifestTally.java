@@ -47,7 +47,7 @@ public class ManifestTally {
     // Read one log file and add its records to the shared tallies.
     // A line that cannot be counted is recorded, never silently dropped.
     private void processFile(Path f) {
-        try (BufferedReader r = ManifestFiles.openLog(f)) {
+        try (BufferedReader r = ManifestFiles.openManifest(f)) {
             String line;
             int lineNo = 0;
             while ((line = r.readLine()) != null) {

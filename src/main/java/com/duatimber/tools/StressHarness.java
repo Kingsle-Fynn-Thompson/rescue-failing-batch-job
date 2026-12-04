@@ -21,7 +21,7 @@ public final class StressHarness {
             return;
         }
         String[] e = Files.readString(expectedFile).trim().split(",");
-        long expGrand = Long.parseLong(e[0]), expScalar = Long.parseLong(e[1]);
+        long expGrand = Long.parseLong(e[0]), expOverweight = Long.parseLong(e[1]);
         int expWarnings = Integer.parseInt(e[2]);
         AtomicInteger crashedWorkers = new AtomicInteger();
         Thread.setDefaultUncaughtExceptionHandler((t, ex) -> crashedWorkers.incrementAndGet());
@@ -33,12 +33,12 @@ public final class StressHarness {
             TallyResult result = new ManifestTally().run(threads);
             long grand = result.grandTotalKg();
             boolean crashed = crashedWorkers.get() > before;
-            boolean bad = grand != expGrand || result.overweightContainers() != expScalar || result.warnings().size() != expWarnings;
+            boolean bad = grand != expGrand || result.overweightContainers() != expOverweight || result.warnings().size() != expWarnings;
             if (crashed) crashedRuns++;
             if (bad) wrong++;
             if ((crashed || bad) && shown++ < 10) {
                 System.out.println("run " + i + ": grand " + grand + " (expected " + expGrand + "), overweight containers "
-                        + result.overweightContainers() + " (expected " + expScalar + "), overweight flags " + result.warnings().size()
+                        + result.overweightContainers() + " (expected " + expOverweight + "), overweight flags " + result.warnings().size()
                         + " (expected " + expWarnings + ")" + (crashed ? ", a worker thread crashed" : ""));
             }
         }
