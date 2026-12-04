@@ -5,6 +5,7 @@ import com.duatimber.tally.ManifestTally;
 import com.duatimber.tally.TallyResult;
 
 import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.concurrent.atomic.AtomicInteger;
 
 // Runs the tally many times and compares every result with the known correct answer.
@@ -14,7 +15,12 @@ public final class StressHarness {
     private StressHarness() {}
 
     public static void run(int runs, int threads) throws Exception {
-        String[] e = Files.readString(ManifestFiles.DATA.resolve("EXPECTED.txt")).trim().split(",");
+        Path expectedFile = ManifestFiles.DATA.resolve("EXPECTED.txt");
+        if (!Files.exists(expectedFile)) {
+            System.err.println("Cannot find " + expectedFile + ". Create it first with: java -cp target/classes BatchTally generate");
+            return;
+        }
+        String[] e = Files.readString(expectedFile).trim().split(",");
         long expGrand = Long.parseLong(e[0]), expScalar = Long.parseLong(e[1]);
         int expWarnings = Integer.parseInt(e[2]);
         AtomicInteger crashedWorkers = new AtomicInteger();
