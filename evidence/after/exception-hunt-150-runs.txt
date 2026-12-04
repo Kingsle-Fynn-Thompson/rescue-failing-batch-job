@@ -1,0 +1,1200 @@
+﻿--- run 1 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 2 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 3 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 4 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 5 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 6 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 7 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 8 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 9 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 10 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 11 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 12 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 13 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 14 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 15 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 16 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 17 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 18 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 19 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 20 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 21 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 22 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 23 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 24 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 25 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 26 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 27 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 28 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 29 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 30 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 31 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 32 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 33 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 34 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 35 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 36 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 37 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 38 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 39 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 40 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 41 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 42 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 43 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 44 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 45 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 46 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 47 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 48 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 49 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 50 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 51 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 52 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 53 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 54 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 55 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 56 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 57 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 58 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 59 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 60 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 61 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 62 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 63 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 64 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 65 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 66 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 67 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 68 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 69 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 70 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 71 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 72 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 73 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 74 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 75 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 76 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 77 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 78 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 79 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 80 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 81 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 82 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 83 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 84 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 85 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 86 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 87 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 88 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 89 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 90 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 91 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 92 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 93 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 94 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 95 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 96 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 97 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 98 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 99 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 100 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 101 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 102 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 103 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 104 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 105 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 106 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 107 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 108 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 109 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 110 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 111 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 112 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 113 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 114 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 115 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 116 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 117 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 118 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 119 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 120 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 121 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 122 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 123 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 124 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 125 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 126 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 127 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 128 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 129 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 130 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 131 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 132 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 133 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 134 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 135 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 136 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 137 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 138 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 139 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 140 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 141 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 142 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 143 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 144 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 145 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 146 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 147 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 148 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 149 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
+--- run 150 ---
+150 vessels loaded, 191802923 kg in total.
+251 containers over their legal limit, for example:
+  Overweight: DUA118-20 on VESSEL_118, 26113 kg (export limit 26000)
+  Overweight: DUA085-25 on VESSEL_085, 26059 kg (export limit 26000)
+  Overweight: DUA076-42 on VESSEL_076, 26467 kg (export limit 26000)
+  Overweight: DUA066-23 on VESSEL_066, 26353 kg (export limit 26000)
+  Overweight: DUA023-01 on VESSEL_023, 26223 kg (export limit 26000)
