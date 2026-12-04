@@ -26,12 +26,12 @@ So the rules cannot be forgotten. The one place the compiler cannot check is the
 
 ## 4. Improvement beyond the brief: bad lines are reported, not lost
 
-**What the original did.** `processFile` only caught `IOException`. A line with too few fields or a weight that was not a number threw an error that nobody caught, so the worker thread died and the rest of that vessel's file was never read. The program still printed a normal-looking report.
+**What the original did.** `processFile` only caught `IOException`. A line with too few fields or a weight that was not a number threw an error that nobody caught, so the worker thread died and the rest of that vessel's file was never read. The program still printed a normal-looking report. A line with an unknown consignment type, such as TRANSHIPMENT, was skipped with no error and no message: it was not counted, not checked against any limit, and the report looked normal. I confirmed all of this by running the original code (commit `fba083f`) on a copy of one manifest. A line with too few fields killed the worker with `ArrayIndexOutOfBoundsException`, and a valid line after it was never counted (1273381 kg). A TRANSHIPMENT line was silently skipped, and the valid line after it was counted (1293381 kg).
 
 **What it does now.** `ManifestParser` checks each line and throws a `ManifestException` with the reason. `processFile` catches it, records the file name, the line number, the reason and the line itself, and carries on with the next line. The report ends with a section such as "3 lines could not be read and were NOT counted", with examples.
 
 **Why it matters.**
-- *For the business:* a container on a bad line can never be missed without anyone knowing. The totals say how many lines were left out, so a clerk knows to check them. Before, an overweight container could disappear and the report looked fine.
+- *For the business:* a container on a bad line can never be missed without anyone knowing. The report says how many lines were left out, so a clerk knows to check them. Before, an overweight container could disappear and the report looked fine.
 - *For the next engineer:* when transhipment arrives, a transhipment line is rejected and listed until the parser handles it. It is not silently counted wrongly or dropped. The report points to the exact file and line to look at.
 
-**How I checked it.** I added four bad lines to a copy of one manifest: too few fields, a non-numeric weight, an unknown type, and one valid line. The program counted the valid line, rejected the other three with their reasons, and carried on. 
+**How I checked it.** I added three bad lines (too few fields, a non-numeric weight, an unknown type) and one valid line to a copy of one manifest. The program counted the valid line, rejected the three bad ones with their reasons, and carried on (1293381 kg, 3 lines listed).
