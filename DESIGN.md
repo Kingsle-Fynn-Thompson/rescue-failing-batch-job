@@ -35,3 +35,9 @@ So the rules cannot be forgotten. The one place the compiler cannot check is the
 - *For the next engineer:* when transhipment arrives, a transhipment line is rejected and listed until the parser handles it. It is not silently counted wrongly or dropped. The report points to the exact file and line to look at.
 
 **How I checked it.** I added three bad lines (too few fields, a non-numeric weight, an unknown type) and one valid line to a copy of one manifest. The program counted the valid line, rejected the three bad ones with their reasons, and carried on (1293381 kg, 3 lines listed).
+
+## 5. Choices I left as they are
+- **Reader counters in `ManifestFiles`:** they exist so the stress harness can prove readers are closed. That check is the evidence the leak is fixed, so I kept it.
+- **Parsing rules:** I did not make parsing stricter (exact field count, trimming spaces). That would change which lines are accepted, and the brief says to report exactly what the original reports. It is a decision for the business.
+- **Thread counts:** a normal run uses 8 workers, as in the original. The stress test uses 16 to put the tally under more pressure.
+- **One tally per run:** each run creates a new `ManifestTally`, so the shared tallies are never reused.
